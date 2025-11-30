@@ -1,0 +1,5 @@
+.DS_Store
+.cache/
+.zig-cache/
+zig-out/
+compile_commands.json
